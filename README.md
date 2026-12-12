@@ -6,6 +6,9 @@
 ## Favorites page UI
 ![Movie Listing - Favorite Movies](/Favorites.JPG)
 
+## Search Functionality UI
+![Movie Listing - Search Functionality](/Search-Functionality.JPG)
+
 # React Learning Project 
 - We going to note down here the things which are either important or new to us. So next time when we want to revise topics will just go through this file to get over-view.
 - Let's start with this simple example 
